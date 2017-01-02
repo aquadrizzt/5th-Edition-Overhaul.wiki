@@ -17,3 +17,10 @@
 - **Evermemory**: +1 1st level spell slot 
 - **Traveler's Robe**: advantage on Dexterity saving throws 
 - **Girdle of Piercing**: resistance to piercing damage 
+
+## NPCs 
+- **Imoen**: NG Female Human Rogue [Arcane Trickster] 
+- **Xzar**: CE Male Human Warlock [Alienist]
+- **Montaron**: NE Male Halfling Rogue [Assassin] 
+- **Jaheira**: NG Female Half-Elf Paladin [Feyknight] 
+- **Khalid**: NG Male Half-Elf Fighter [Champion]
