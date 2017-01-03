@@ -2,7 +2,17 @@
 
 **Current Goal**: Candlekeep, AR2700, AR2800, Friendly Arm Inn 
 
+## Core Systems 
+- Advantage/Disadvantage: done (except for spells) 
+- Resistance/Vulnerability: in development 
+- Racial Bonuses: done
+- Item Proficiency and Revision: in development 
+
 ## Classes 
+- Fighter: done 
+-- Champion: done 
+-- Eldritch Knight: done except for spells 
+- Rogue: in development 
 
 ## Creatures 
 - Gibberling
